@@ -64,7 +64,7 @@
 (defun sync-mock ()
   (commando:with-posix-cwd (qmerge "dists")
     (commando:run "rm" "-rf" "mock")
-    (commando:run "rsync" "-av" "darkhorse:quicklisp/dists/mock/" "mock")))
+    (commando:run "rsync" "-av" "quicklisp@quicklisp:quicklisp/dists/mock/" "mock")))
 
 (defgeneric write-index-entry (object stream)
   (:documentation
